@@ -1,0 +1,8 @@
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\bin\Debug\Activity 1-4 Arrays.exe.config
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\bin\Debug\Activity 1-4 Arrays.exe
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\bin\Debug\Activity 1-4 Arrays.pdb
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\obj\Debug\Activity 1-4 Arrays.csproj.AssemblyReference.cache
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\obj\Debug\Activity 1-4 Arrays.csproj.CoreCompileInputs.cache
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\obj\Debug\Activity 1-4 Arrays.exe
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\obj\Debug\Activity 1-4 Arrays.pdb
+C:\Activity 1-4. Arrays\Activity 1-4 Arrays\obj\Debug\Activity 1-4 Arrays.exe.config
